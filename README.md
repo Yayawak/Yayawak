@@ -2,7 +2,8 @@
 
 Software engineer in Bangkok. I build backends in **Go** and **Java**, web apps in **React / Next.js**, and mobile apps in **Flutter**, usually end to end: data model, API, interface, deployment.
 
-- Freelance software engineer since 2023, 10+ client projects
+- 4+ years building software, 20+ projects delivered
+- Freelance software engineer since 2023
 - Backend developer at KDAI, 2024–2025
 - BSc Computer Science, KMITL, 2022–2026
 
